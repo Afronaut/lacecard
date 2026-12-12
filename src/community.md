@@ -1,3 +1,6 @@
+---
+title: Community
+---
 <div class="module module-blogroll">
         <h2>Blogroll</h2>
         <ul class="plain-list">

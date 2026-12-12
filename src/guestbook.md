@@ -1,7 +1,7 @@
 ---
-title: Guestbook
+title: Say hello!
 ---
-
+<blockquote style="width: 100%;">
 <guestbook-form
   guestbook="https://webweav.ing/websites/15huk79ine2i/guestbook"></guestbook-form>
 <guestbook-comments
@@ -43,3 +43,4 @@ title: Guestbook
         }
     </style>
 </template>
+</blockquote>

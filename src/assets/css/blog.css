@@ -1,4 +1,5 @@
 
+
 .layoutContainer {
     width: 100%;
     display: grid;
@@ -23,14 +24,15 @@
 
 .content {
     overflow-y: hidden;
-    margin: 5vh 10vw 3vh 10vw;
+    margin: 2vh 10vw 3vh 10vw;
     justify-self: center;
     align-self: center;
     background-color: #e6d7a6;
     background-image: url("/assets/images/sandbg.jpg");
     background-repeat: repeat;
-    padding: 2em 6em 2em 6em;
-    max-height: 80vh;
+    padding-left: 6em;
+    padding-right: 6em;
+    height: 90vh;
     border-image-slice: 17;
     border-image-width: 17px;
     border-image-repeat: round;
@@ -40,11 +42,14 @@
     border-image-source: url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADoAAAA6AgMAAACc1aK7AAAADFBMVEXBSFUAAACJl1u9wp0xPxeKAAAAAnRSTlP/AOW3MEoAAAEYSURBVHjabdPBaoQwEAZgL32AQuPBi69iwaHXCnWXesmphfgOPkYFvbvgvs0e+ibtfSf+0X8JGUZhyMynmJjFYdrHqDKz9qflyCrL1+vMrLJiHN33nr3W3deFqbV76J91fqLXqmcWPu3kdF2vPYq50kuO9aLzvry+f5gnfyv883p5kee60Zvkk/frtny7/Q2lNGbza2vPv/+DtU2++VJCsxJ8CbwJvgm1wK8HlOcbfNbw2Q+fHnyuw+d82mc/fHrwuQ6f82mf/fDppd+f87Gf/j700u/P+dhPfx968Llf8Lmf8Lnf8Hke4PO8wOd5gs/zBr9lbH73s4Ycne/vL9c9vf+5zEd6f5zckWrn6ESu6gGDp378v0VxB/tfISoH0oPHAAAAAElFTkSuQmCC");
 }
 .scrollbox{
-    margin: 20px 11px 20px 19px;
-    height: 100%;
+    margin: 11px 20px 11px 40px;
+    height: 87vh;
     overflow-y: scroll;
 }
 
+.spacer {
+    height: 3em;
+}
 .sidebar {
     grid-area: sidebar;
     height: 100%;
@@ -65,9 +70,9 @@
 nav {
     height: 100%;
     display: flex;
-    flex-direction: column;
     justify-content: center;
     align-items: center;
+    font-size: 2.2em;
 }
 
 .menu {
@@ -86,6 +91,7 @@ nav {
     flex-wrap: nowrap;
     justify-content: space-around;
     align-items: stretch;
+   
 }
 
 .menu li {
@@ -104,9 +110,9 @@ nav {
     & a:hover {
     text-decoration-line: none;
     line-height: 150%;
-
-
+    
 }
+
 
 }
 
@@ -114,6 +120,8 @@ nav {
 
 
 blockquote {
+    width: fit-content;
+    background-color: #ffffff00;
     color: #44291a;
     padding: 12px 2em 10px 2em;
     border-image-slice: 20 11 20 19 fill;
