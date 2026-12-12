@@ -1,0 +1,126 @@
+
+.layoutContainer {
+    width: 100%;
+    display: grid;
+    grid:
+        "sidebar content" 1fr / 15vw auto;
+}
+
+.contentContainer {
+    justify-content: center;
+    background-color: #ba8f6c;
+    color: black;
+    background-image: url("/assets/images/flowertilefloor.jpg");
+    grid-area: content;
+    display: flex;
+    flex-direction: row;
+    min-height: 100vh;
+    overflow-y: hidden;
+    scrollbar-width: thin;
+    scrollbar-color: #6d675c #f8ebd5;
+
+}
+
+.content {
+    overflow-y: hidden;
+    margin: 5vh 10vw 3vh 10vw;
+    justify-self: center;
+    align-self: center;
+    background-color: #e6d7a6;
+    background-image: url("/assets/images/sandbg.jpg");
+    background-repeat: repeat;
+    padding: 2em 6em 2em 6em;
+    max-height: 80vh;
+    border-image-slice: 17;
+    border-image-width: 17px;
+    border-image-repeat: round;
+    border-style: solid;
+    border-color: transparent;
+    image-rendering: pixelated;
+    border-image-source: url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADoAAAA6AgMAAACc1aK7AAAADFBMVEXBSFUAAACJl1u9wp0xPxeKAAAAAnRSTlP/AOW3MEoAAAEYSURBVHjabdPBaoQwEAZgL32AQuPBi69iwaHXCnWXesmphfgOPkYFvbvgvs0e+ibtfSf+0X8JGUZhyMynmJjFYdrHqDKz9qflyCrL1+vMrLJiHN33nr3W3deFqbV76J91fqLXqmcWPu3kdF2vPYq50kuO9aLzvry+f5gnfyv883p5kee60Zvkk/frtny7/Q2lNGbza2vPv/+DtU2++VJCsxJ8CbwJvgm1wK8HlOcbfNbw2Q+fHnyuw+d82mc/fHrwuQ6f82mf/fDppd+f87Gf/j700u/P+dhPfx968Llf8Lmf8Lnf8Hke4PO8wOd5gs/zBr9lbH73s4Ycne/vL9c9vf+5zEd6f5zckWrn6ESu6gGDp378v0VxB/tfISoH0oPHAAAAAElFTkSuQmCC");
+}
+.scrollbox{
+    margin: 20px 11px 20px 19px;
+    height: 100%;
+    overflow-y: scroll;
+}
+
+.sidebar {
+    grid-area: sidebar;
+    height: 100%;
+    position: fixed;
+    left: 0;
+    top: 0;
+    height: 100%;
+    padding: 8px;
+    width: 15vw;
+    height: 100%;
+    border-right: 8px solid #9c7131;
+    background-color: #ffffff;
+    background-image: url("/assets/images/inkfloral.jpg");
+    background-position: center;
+    background-size: repeat;
+}
+
+nav {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.menu {
+    height: 80%;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    flex-wrap: nowrap;
+    justify-content: space-around;
+    align-items: stretch;
+}
+.menu ul {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    flex-wrap: nowrap;
+    justify-content: space-around;
+    align-items: stretch;
+}
+
+.menu li {
+    flex: 1 1 auto;
+    text-decoration: none;
+    display: inline;
+    text-align: center;
+    text-justify: center;
+    justify-content: center;
+    background: #e6d7a6;
+    background-image: url("/assets/images/sandbg.jpg");
+    border: 1px solid #44291a;
+    border-radius: 4px;
+    box-shadow: 0 2px 6px 0 rgba(0, 0, 0, 0.419);
+    cursor: pointer;
+    & a:hover {
+    text-decoration-line: none;
+    line-height: 150%;
+
+
+}
+
+}
+
+/*css borders */
+
+
+blockquote {
+    color: #44291a;
+    padding: 12px 2em 10px 2em;
+    border-image-slice: 20 11 20 19 fill;
+    border-image-width: 20px 11px 20px 19px;
+    border-image-repeat: repeat round;
+    border-style: solid;
+    border-color: transparent;
+    image-rendering: pixelated;
+    border-image-source: url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADEAAABoCAMAAABvw+gRAAAALVBMVEUAAADu7u6qqqqZmZmIiIh3d3e7u7vMzMz////d3d1mZmZVVVX+/v7v7+/w8PCGxkBUAAAAAXRSTlMAQObYZgAAA+lJREFUeNqNWAmC2zAINKeM4u3/n9tYK2yTcdzSY3UwGhAINlkuQiyibzE1MxbTfcbMsq/zAmLmjda30HqVoKAIFzWVqq9TowAo50TRxPQK8PVB6JfN9YT0+KJaOZtqYQAXQMjzArRq01coif1SXJZAtW6RciLy5EqFh/ySyPosiTwQ1nLtmxN0DmIgwCS6mJIbubUHnv/LqASdiHLoQ2j6noGw+yTTj3koM2fiIQsiVjJ+i9Izx8gsN7N4o0c4Wf9l1RSLHTDwbRhU4k3HSuiCorfBe0A8Jw1JvnF1nwD3p3dC+qtvlOOS+/gGaGhxXOGvuCsOlOPGuxmHV8YqVFyGSEZBpM5TbpFC7n59IoTZTnAyJvVAmJSTKgBhmlcF5xXi6oecm43biiyfVvWW88ZhIQ6xq9y6+GG/Wx8t4VAgoBgczq4iKpwFUqAjlPvF3DXHayB8UdaXpc/G0KoSlUlyWHPhNq3iewfynwyCNobTKH+qqUPNKCij+VgYqFSfMWUT8+IrkBHtCIYw05xuP7f1yhyOTNn+lMeViO6g/pCP80XNtTQuviETIQ/PCEOSHA9JXnED0dNMINmgWtCMR3I24ZbocVVo5ERMCDfrTaFElVnIbpVTRKwrL8NEPVQ2uOGs1Natt2h9pmIrRmHnBOHTig0K3PTDupkdWB70J0ktPiOvwj1iGIUtKmnoEvPe5jzc8p0frg8a+shdaxkC526unIdu23Qd8or5mDX104afP9tHRIhmtjdaUQhvl2o3oMsrqBGkGnmdl0PQyE4OrHD81MaAZlpFX5Q2RPF8g8X+vF3wPa16HYRdXz5hebvFtUTQK46sZLG1eF6Js7bzi47GwOyQVal/7R+NTTJ15fJsf2oVzW5QxbnWROiDz4ihXSMryyLcTbuqTYSu9UVVGuKzIgY7eA427Rx89nNpHsqoRReK0aPOnTem1tMNKIiXQYL0xRGqiEVLJa4UKJmJqV9GQEHDj9o/qOps0KUGggnduO2cNN+5ciqTd/7wfINy/UZ4m83Yhd27zJ2E/FTmgciayCNJMuYglAiPufDaEdDkAKULv4K5RfMJWASqCtSShaf2RBR9EDs12fGzAXKQ5jOSFlK/PrgH0tBqHDQyFykQxTsgScO1e5RESlvq5ygG5hsfKBECjQ9Ldpk3KRyghGvB+XsJnI7jk6Ond9ipsOa77xztyaRKHeJLeYQAADfU74IWqUD0eUgbiOkI3Z9dQOQzrfReAx0Jc/gu6vkLE1b4NgqOLUuhgp9s8NGdnE1tOaXrqRr3WFZdipixRwRFEBGtFOuYrWPWWNh0ARFRURFR3Uc2f8r47yD4C5YqfMcto41mAAAAAElFTkSuQmCC");
+}
