@@ -4,9 +4,6 @@ date: 2026-07-15
 description: "How to optimize Netlify build times by caching data fetches, removing unused webhooks, and reducing build minutes."
 postType: article
 tags: ["eleventy", "netlify", "performance", "deployment", "tutorial"]
-featured_image: /assets/images/posts/netlify-build-optimization.jpg
-featured_image_alt: "Victorian-style chromolithograph advertisement featuring an oversized ornate gold pocket watch with a white face, black Roman numerals, and a small seconds subdial, the hands pointing to just past twelve. Four cherubs surround the watch: one on the left trails a long red ribbon, one perches on the upper right rim, and two more recline together at the base draped in red fabric among ivy and roses. Ivy vines drape over the watch's crown, and four dark shield-shaped badges around the rim read 'Fine Diamonds,' 'Reliable Watches,' 'Artistic Jewelry,' and 'Standard Silverware.' The scene sits against a teal, cloud-streaked sky, with 'Aston & Hall Sc.' credited in the lower right corner."
-featured_image_caption: "'Fine diamonds, reliable watches, artistic jewelry, standard silverware' by Aston & Hall sc. 1880. Original public domain image from the Library of Congress. | [Flickr](https://www.rawpixel.com/image/8627093/image-art-vintage-golden) (edited by the Author)"
 ---
 
 After optimizing your Eleventy build locally, you might still face build time limits on your hosting platform. Netlify's free tier gives you 300 build minutes per month. If your build takes 2-3 minutes and you deploy daily, you'll hit that limit quickly.

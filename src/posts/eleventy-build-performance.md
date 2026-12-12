@@ -5,7 +5,7 @@ description: "How to audit Eleventy build benchmarks and cut build time by cachi
 postType: article
 tags: ["eleventy", "performance", "developer-experience", "tutorial"]
 featured_image: /assets/images/posts/eleventy-build-performance.jpg
-featured_image_alt: "Three jockeys race side by side on horseback in a flat racing scene rendered in a bold graphic illustration style. The horses—one dark, one white, one dark bay—surge forward at full gallop against a vivid coral-red background. The jockeys lean low over their mounts' necks, dressed in racing silks and caps. The palette is limited to deep teal-black, white, gold, and red, the image has the feel of a vintage screen-print/linocut poster."
+featured_image_alt: "Threinocut poster."
 featured_image_caption: "'The Runners' (1900), vintage horse racing illustration. Original from Library of Congress | [Rawpixel](https://www.rawpixel.com/image/8627614/image-art-vintage-public-domain) (edited by the Author)"
 ---
 

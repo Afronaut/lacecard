@@ -4,9 +4,6 @@ date: 2026-01-06
 description: "How to build a comment system for a static site using IndieAuth and Netlify Functions, storing comments in your git repository."
 postType: article
 tags: ["indieweb", "indieauth", "netlify", "serverless", "tutorial"]
-featured_image: /assets/images/posts/indieauth-comments.jpg
-featured_image_alt: "Black coffee mug on a desk displaying white text that reads 'COMMENTS HAVE BEEN DISABLED' in a playful handwritten font. The mug sits in front of a laptop keyboard with a monitor visible in the background, creating a typical home office workspace setting."
-featured_image_caption: "Comments are certainly not disabled on this post, or any other post for that matter! [Source](https://wordpress.org/photos/photo/2756223513/)"
 ---
 
 This guide shows you how to build a comment system for a static site using IndieAuth and Netlify Functions. Comments are stored in your git repository, giving you full ownership without third-party services.
