@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="{{ site.language }}" class="no-js">
+  <head>
+    {% include "partials/head.njk" %}
+    <link rel="stylesheet" href="/assets/css/blog.css">
+  </head>
+
+  <body>
+    <script>
+    document.documentElement.classList.remove("no-js");
+    </script>
+
+    <div class="layoutContainer">
+      <div class="sidebar">
+        <nav aria-label="Primary">
+          <ul class="menu">
+            {% include "partials/nav.njk" %}
+          </ul>
+        </nav>
+      </div>
+      <div class="contentContainer">
+        <div class="content">
+          <div class="scrollbox">
+          {% block mainBody %} {% endblock %}
+          </div>
+        </div>
+      </div>
+    </div>
+    {% getBundle "fontawesome" %}
+  </body>
+  {% block scripts %}
+  {% endblock %}
+</html>

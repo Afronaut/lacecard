@@ -1,0 +1,4 @@
+ {% getBundle "fontawesome" %}
+
+
+ 
