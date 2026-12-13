@@ -4,14 +4,14 @@ title: About
 
 {% include "partials/h-card.njk" %}
 
-Replace this paragraph with a bio. This page renders the [h-card](https://indieweb.org/h-card)
-partial above, the same block used in the site footer. Edit
-`src/_data/site.js` once and both places update.
+I wanna use this blog to write about lesbianism and politics. And sometimes media logging I suppose.
 
-## More Information (slash pages)
+Feel free to hotlink my button: <div class="button-hotlink"> <span class="button-field"><img src="https://sidd.sproutling.site/hotlink/lacecard-button.png" alt="lacecard site button"></span> <span class="button-field"> <textarea >
+<a href="https://lacecard.siddfinch.dev/" target="_blank"><img src="https://sidd.sproutling.site/hotlink/lacecard-button.png" alt="lacecard blog button"></a></textarea> </span> </div>
+
+## More Information
 
 - [/Colophon](/colophon/): About this site's design and technology
-- [/Comments](/comments/): About comments implementation and webmentions
 - [/Style](/style/): Markdown typograhpy samples
 
 <div class="module module-stats">

@@ -14,8 +14,8 @@ export default {
   // See https://indieweb.org/h-card
   author: {
     name: "siddFinch",
-    url: "https://lacecard.siddfinch.dev",
-    photo: "/assets/images/author.jpg",
+    url: "https://siddfinch.dev",
+    photo: "/assets/images/lacecard-button.png",
     email: "hello@siddfinch.dev",
     bio: "I'm no good at bios.",
     // rel="me" links. Used to verify your identity across sites (e.g. for
@@ -61,7 +61,7 @@ export default {
     // Old Style body / Humanist headers. A system font stack so there's
     // zero font loading and zero layout shift. See README.md "Fonts" for
     // how to swap in a Google/Bunny Fonts stack instead.
-    body: "'Coming Soon', handwriting",
+    body: "'Sriracha', handwriting",
     heading: "'Almendra SC', serif",
     monospace: "ui-monospace, 'Cascadia Code', 'Source Code Pro', Menlo, Consolas, 'DejaVu Sans Mono', monospace"
   },
