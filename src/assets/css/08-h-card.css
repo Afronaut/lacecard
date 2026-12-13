@@ -10,7 +10,7 @@
 }
 
 .h-card .u-photo {
-  border-radius: 50%;
+  border-radius: 40%;
   width: 64px;
   height: 64px;
   object-fit: cover;
