@@ -24,7 +24,7 @@ export default {
   },
 
   seo: {
-    ogImageDefault: "/assets/images/og-default.png",
+    ogImageDefault: "https://sidd.sproutling.site/assets/icons/lacecard-preview.png",
     // Turn this on if you want twitter:card meta tags too. Open Graph
     // covers most readers (including Mastodon/the fediverse) on its own.
     twitterCardFallback: false
@@ -79,8 +79,8 @@ export default {
       darkGrey: "#6d3c1bff",
       error: "#dc2626",
       success: "#16a34a",
-      linkVisited: "#072e44ff",
-      linkHover: "#6b7a16ff"
+      linkVisited: "#996338ff",
+      linkHover: "#9c630eff"
     },
     dark: {
       bg: "#ffffff",
@@ -92,8 +92,8 @@ export default {
       darkGrey: "#6d3c1bff",
       error: "#dc2626",
       success: "#16a34a",
-      linkVisited: "#072e44ff",
-      linkHover: "#6b7a16ff"
+      linkVisited: "#996338ff",
+      linkHover: "#b18748ff"
     }
   },
 
