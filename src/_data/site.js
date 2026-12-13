@@ -36,7 +36,7 @@ export default {
   // Source repo. Used by the hero's "Learn more" link, the colophon, and
   // the footer's "Source" link. Point this at your own fork once you have
   // one.
-  repoUrl: "https://github.com/brennanbrown/11ty-Indie-Web-Blog-Starter",
+  repoUrl: "https://github.com/Afronaut/lacecard/",
 
 
   webmention: {
@@ -44,8 +44,8 @@ export default {
     // Works identically against webmention.io or a self-hosted mirror
     // (e.g. webmention.folk.zone). Swap these two URLs, the API
     // shape matches either way.
-    endpoint: "https://webmention.io/example.com/webmention",
-    fetchApiBase: "https://webmention.io/api/mentions.jf2",
+    endpoint: "https://webmention.folk.zone/lacecard.siddfinch.dev/webmention",
+    fetchApiBase: "https://webmention.folk.zone/api/mentions.jf2",
     // Never hardcode this. Set WEBMENTION_IO_TOKEN in your environment
     // (locally in `.env`, in Netlify's dashboard for production).
     token: process.env.WEBMENTION_IO_TOKEN
@@ -107,9 +107,9 @@ export default {
   },
 
   credits: {
-    madeBy: "Brennan Kenneth Brown",
-    madeByUrl: "https://brennan.day",
-    project: "Berry House",
-    projectUrl: "https://berryhouse.ca"
+    madeBy: "siddFinch",
+    madeByUrl: "https://siddfinch.dev",
+    project: "Lace Card",
+    projectUrl: "https://lacecard.siddfinch.dev"
   }
 };
