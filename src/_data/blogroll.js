@@ -8,7 +8,5 @@
 // resources list linked from this project's README.
 
 export default [
-  { name: "brennan.day", url: "https://brennan.day/" },
-  { name: "Kicks Condor", url: "https://www.kickscondor.com/" },
-  { name: "Robert Birming", url: "https://robertbirming.com/" }
+  { name: "brennan.day", url: "https://brennan.day/", note: "I orked their starter blog to get indieweb goodies like h-format and webmentions. Super smart, kind, and helpful" }
 ];

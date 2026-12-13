@@ -7,12 +7,10 @@ title: Community
           {% for blog in blogroll %}
             <li>
               <a href="{{ blog.url }}">{{ blog.name }}</a>
+               <span class="module-note">: {{ blog.note }}</span>
             </li>
           {% endfor %}
         </ul>
-        <p class="module-note">A personal list. See
-          <code>src/_data/blogroll.js</code>
-          to make it yours.</p>
       </div>
 
   
@@ -28,4 +26,6 @@ title: Community
 </li>
           {% endfor %}
  </ul>
+         <script src="https://d3ssie.nekoweb.org/sapphic-sites/webring.js"></script>
+<ring-564 site="https://d3ssie.nekoweb.org/index.html"></ring-564>
 </div>
