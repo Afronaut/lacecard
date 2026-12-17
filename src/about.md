@@ -4,7 +4,7 @@ title: About
 
 {% include "partials/h-card.njk" %}
 
-I wanna use this blog to write about lesbianism and politics. And sometimes media logging I suppose.
+I wanna use this blog to write about lesbianism and politics. And sometimes media logging I suppose. My only social media is [sprout.spot](https://siddfinch.sprout.spot), you should absolutely join.
 
 Feel free to hotlink my button: <div class="button-hotlink"> <span class="button-field"><img src="https://sidd.sproutling.site/hotlink/lacecard-button.png" alt="lacecard site button"></span> <span class="button-field"> <textarea >
 <a href="https://lacecard.siddfinch.dev/" target="_blank"><img src="https://sidd.sproutling.site/hotlink/lacecard-button.png" alt="lacecard blog button"></a></textarea> </span> </div>
