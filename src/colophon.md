@@ -13,4 +13,6 @@ What this site is built with:
 - **Webmentions:** [webmention.folk.zone](https://webmention.folk.zone)
 - **Forked off of:** [IndieWeb 11ty Starter](https://github.com/brennanbrown/11ty-Indie-Web-Blog-Starter)
 - **Deployed:** Cloudflare Workers/Pages
-- **Micropub:** [sparkles](https://sparkles.sploot.com)
+- **CMS:** [cms.folk.zone](https://cms.folk.zone) (Pages CMS)
+- **Fonts:** [fonts.bunny.net](https://fonts.bunny.net/)
+- **RSS Styling:** [rss.style](https://www.rss.style/)
