@@ -26,6 +26,11 @@ title: Community
 </li>
           {% endfor %}
  </ul>
-                <script src="https://d3ssie.nekoweb.org/sapphic-sites/webring.js"></script>
-<ring-564 site="https://lacecard.siddfinch.dev/index.html"></ring-564>
+<div>
+    <a href="https://d3ssie.nekoweb.org/sapphic-sites/webring.html"><img src="https://d3ssie.nekoweb.org/sapphic-sites/sapphic_sites.png" alt="sapphic sites"></a><br />
+    <a href="https://d3ssie.nekoweb.org/sapphic-sites/webring.html?action=previous">previous</a>
+    <a href="https://d3ssie.nekoweb.org/sapphic-sites/webring.html?action=random">random</a>
+    <a href="https://d3ssie.nekoweb.org/sapphic-sites/webring.html?action=next">next</a>
+</div>
+							
 </div>
