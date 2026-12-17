@@ -20,7 +20,8 @@ export default {
     bio: "I'm no good at bios.",
     // rel="me" links. Used to verify your identity across sites (e.g. for
     // IndieAuth) and rendered in <head> and the footer h-card.
-    relMe: [ "https://github.com/Afronaut"]
+    relMe: ["https://github.com/Afronaut", "https://siddfinch.sprout.spot"]
+    
   },
 
   seo: {
