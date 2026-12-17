@@ -27,5 +27,5 @@ title: Community
           {% endfor %}
  </ul>
                 <script src="https://d3ssie.nekoweb.org/sapphic-sites/webring.js"></script>
-<ring-564 site="https://lacecard.siddfinch.dev/community/index.html"></ring-564>
+<ring-564 site="https://lacecard.siddfinch.dev/index.html"></ring-564>
 </div>
