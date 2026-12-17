@@ -8,5 +8,7 @@
 // resources list linked from this project's README.
 
 export default [
-  { name: "brennan.day", url: "https://brennan.day/", note: "I forked their starter blog to get indieweb goodies like h-format and webmentions. Super smart, kind, and helpful" }
+  { name: "brennan.day", url: "https://brennan.day/", note: "I forked their starter blog to get indieweb goodies like h-format and webmentions. Super smart, kind, and helpful" },
+  { name: "shens.world", url: "https://shens.world/", note: "Great takes and a great way to start exploring the web" },
+  { name: "thefrugalgamer.net", url: "https://www.thefrugalgamer.net/blog/", note: "Just a really interesting peer into their life"}
 ];
