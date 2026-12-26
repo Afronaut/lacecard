@@ -39,14 +39,14 @@ export default {
   // one.
   repoUrl: "https://github.com/Afronaut/lacecard/",
 
-
   webmention: {
     enabled: true,
-    // Works identically against webmention.io or a self-hosted mirror
-    // (e.g. webmention.folk.zone). Swap these two URLs, the API
-    // shape matches either way.
-    endpoint: "https://webmention.folk.zone/lacecard.siddfinch.dev/webmention",
-    fetchApiBase: "https://webmention.folk.zone/api/mentions.jf2",
+    // Works identically with webmention.io or a self-hosted mirror
+    // (e.g. webmention.folk.zone). Set these values here or with
+    // environment variables.
+    endpoint: process.env.WEBMENTION_ENDPOINT || "https://webmention.folk.zone/lacecard.siddfinch.dev/webmention",
+    fetchApiBase: process.env.WEBMENTION_API_BASE || "https://webmention.folk.zone/api/mentions.jf2",
+    domain: process.env.WEBMENTION_DOMAIN || "https://lacecard.siddfinch.dev",
     // Never hardcode this. Set WEBMENTION_IO_TOKEN in your environment
     // (locally in `.env`, in Netlify's dashboard for production).
     token: process.env.WEBMENTION_IO_TOKEN

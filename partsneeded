@@ -1,4 +1,8 @@
  {% getBundle "fontawesome" %}
 
+ curl -X POST "https://webmention.folk.zone/lacecard.siddfinch.dev/webmention" \
+  -d "source=https://lacecard.siddfinch.dev/posts//this-is-note-post-test/" \
+  -d "target=https://lacecard.siddfinch.dev/posts/first-post-with-cms-folk-zone/"
+
 
  
