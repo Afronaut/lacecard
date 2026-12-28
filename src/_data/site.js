@@ -7,9 +7,8 @@
 export default {
   title: "Lace Card",
   description: "A blog by siddFinch",
-  url: "https://lacecard.siddfinch.dev", // no trailing slash
+  url: process.env.SITE_URL || process.env.URL || "https://lacecard.siddfinch.dev", // no trailing slash
   language: "en",
-
   // IndieWeb author h-card. Used in the footer, /about, and post bylines.
   // See https://indieweb.org/h-card
   author: {
