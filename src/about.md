@@ -4,7 +4,7 @@ title: About
 
 {% include "partials/h-card.njk" %}
 
-I wanna use this blog to write about lesbianism and politics. And sometimes media logging I suppose. My only social media is [sprout.spot](https://siddfinch.sprout.spot), you should absolutely join.
+I wanna use this blog to write about lesbianism and politics. And sometimes responsing to others. My only social media is [sprout.spot](https://siddfinch.sprout.spot), you should absolutely join.  
 
 Feel free to hotlink my button: <div class="button-hotlink"> <span class="button-field"><img src="https://sidd.sproutling.site/hotlink/lacecard-button.png" alt="lacecard site button"></span> <span class="button-field"> <textarea >
 <a href="https://lacecard.siddfinch.dev/" target="_blank"><img src="https://sidd.sproutling.site/hotlink/lacecard-button.png" alt="lacecard blog button"></a></textarea> </span> </div>
@@ -12,7 +12,7 @@ Feel free to hotlink my button: <div class="button-hotlink"> <span class="button
 ## More Information
 
 - [/Colophon](/colophon/): About this site's design and technology
-- [/Style](/style/): Markdown typograhpy samples
+- [/Style](/style/): Markdown typograhpy samples 
 
 <div class="module module-stats">
         <h2>Stats</h2>
@@ -56,6 +56,7 @@ Feel free to hotlink my button: <div class="button-hotlink"> <span class="button
 <div class="module module-elsewhere">
         <h2>Elsewhere</h2>
         <ul class="icon-list">
+         <li>  <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i> <a href="https://www.imood.com/users/mustarddayart"><img src="https://moods.imood.com/display/uname-mustarddayart/imood.gif" alt="The current mood of mustarddayart at www.imood.com" border="0"></a> </li>
           {% for url in site.author.relMe %}
             <li>
               <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
