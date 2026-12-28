@@ -251,18 +251,3 @@ nav {
     flex-wrap: wrap;
 }
 
-.guestbookgrid {
-  display: inline-grid;
-  grid-template-columns: auto auto;
-  column-gap: 10px;
-}
-
-.guestbookgridcolumnone {
-  grid-column-start: 1;
-  grid-column-end: 1;
-}
-
-.guestbookgridcolumntwo {
-  grid-column-start: 2;
-  grid-column-end: 2;
-}

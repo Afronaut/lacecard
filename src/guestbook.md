@@ -1,22 +1,10 @@
 ---
 title: Say hello!
 ---
-## Feel free to request a blog entry response for your questions
+## Feel free to request a blogresponse for your questions
 <blockquote style="width: 100%;">
-  <div class="guestbookgrid">
-                <div class="comment">
-                    <div class="guestbookcolumnone">
-                        <div class="guestbookform">
-                            <guestbook-form guestbook="https://webweav.ing/websites/15huk79ine2i/guestbook"></guestbook-form>
-                        </div>
-                    </div>
-                </div>
-                    <div class="guestbookcolumntwo">
-                        <div class="guestbookcomments">
-                            <guestbook-comments guestbook="https://webweav.ing/websites/15huk79ine2i/guestbook"></guestbook-comments>
-                        </div>
-                    </div>
-            </div>
+  <guestbook-form guestbook="https://webweav.ing/websites/15huk79ine2i/guestbook"></guestbook-form>
+<guestbook-comments guestbook="https://webweav.ing/websites/15huk79ine2i/guestbook"></guestbook-comments>
 <template id="custom-guestbook-comments">
     <style>
         .comment-list {
