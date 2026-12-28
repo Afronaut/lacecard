@@ -3,18 +3,28 @@
  # Displays webmentions for a post. Fetched at build time via
  # src/_data/webmentions.js.
  #}
-{% set webmentions = webmentions[page.url] %}
-{% if webmentions and webmentions.length > 0 %}
+{% set mentions = webmentions | webmentionsForUrl(site.url + page.url) %}
+{% if mentions and mentions.length > 0 %}
   <section class="webmentions">
     <h2>Webmentions</h2>
     <ul class="webmentions-list">
-      {% for mention in webmentions %}
+      {% for mention in mentions %}
         <li class="webmention">
           <div class="webmention-author">
+            {% set authorUrl = mention.author.url or mention.url %}
+            {%
+              set authorName = mention.author.name or (authorUrl | hostname) or "Someone"
+            %}
             {% if mention.author.photo %}
-              <img src="{{ mention.author.photo }}" alt="{{ mention.author.name }}" width="40" height="40" loading="lazy">
+              <img
+                src="{{ mention.author.photo }}"
+                alt="{{ authorName }}"
+                width="40"
+                height="40"
+                loading="lazy"
+              >
             {% endif %}
-            <a class="p-name u-url" href="{{ mention.author.url }}">{{ mention.author.name }}</a>
+            <a class="p-name u-url" href="{{ authorUrl }}">{{ authorName }}</a>
             <span class="webmention-type">
               {% if mention['wm-property'] == 'like-of' %}
                 liked this
@@ -28,13 +38,15 @@
                 replied
               {% endif %}
             </span>
-            <time class="dt-published" datetime="{{ mention.published }}">
-              {{ mention.published | readableDate }}
-            </time>
+            {% if mention.published %}
+              <time class="dt-published" datetime="{{ mention.published }}">
+                {{ mention.published | readableDate }}
+              </time>
+            {% endif %}
           </div>
           {% if mention.content and mention.content.text %}
             <div class="webmention-content">
-              <p class="p-content">{{ mention.content.text }}</p>
+              <p class="p-content">{{ mention.content.text | excerpt(280) }}</p>
               <a class="u-url" href="{{ mention.url }}">View original</a>
             </div>
           {% endif %}
@@ -45,6 +57,12 @@
 {% else %}
   <section class="webmentions">
     <h2>Webmentions</h2>
-    <p class="webmentions-empty">No webmentions yet. <a href="https://indieweb.org/Webmention" target="_blank" rel="noopener">Learn about webmentions</a></p>
+    <p class="webmentions-empty">
+      No webmentions yet. <a
+        href="https://indieweb.org/Webmention"
+        target="_blank"
+        rel="noopener"
+      >Learn about webmentions</a>
+    </p>
   </section>
 {% endif %}
