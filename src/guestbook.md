@@ -1,7 +1,7 @@
 ---
 title: Say hello!
 ---
-## Feel free to request a blogresponse for your questions
+## Feel free to request a blog response for your questions
 <blockquote style="width: 100%;">
   <guestbook-form guestbook="https://webweav.ing/websites/15huk79ine2i/guestbook"></guestbook-form>
 <guestbook-comments guestbook="https://webweav.ing/websites/15huk79ine2i/guestbook"></guestbook-comments>
