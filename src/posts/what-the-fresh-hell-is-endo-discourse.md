@@ -67,7 +67,9 @@ That said, I don't want to ignore key differences: Trans identity is related to 
 We love Wikipedia here. It's not the best, but it's more than nothing. 
 
 > Plural identity or plurality is a self-reported identity used by those who believe they experience multiple distinct consciousnesses, identities, or self-states. Various communities dedicated to plurality exist online, including sites for blogging or instant messaging. The plural subculture also includes some who practice tulpamancy as part of the identity.  
+
 I'm not gonna hold you bro this sounds ASS. I does *not* seem like it went through the typical Wikipedia edits at all. But that's just my spider senses tingling, let's read on. Despite my concerns, this article *still* contains a valuable opinion within it.  
+
 > The identity and its related vocabulary was first present in mailing lists of the 1980s.\[1\] In the 1990s, online plural communities and their associated organizations emerged in greater abundance,\[2\] and by 2001, online communities dedicated to plurality started to appear... n 2019, the terms endogenic and traumagenic were discussed during a presentation at the Plural Positivity World Conference.
 
 Now that's pretty rad. A World Conference too!? And I was able to find **one** study including endogenic systems [here](https://repository.mmu.ac.uk/articles/thesis/Exploring_emerging_multiplicity_and_psychosocial_functioning_a_constructivist_grounded_theory_study/32483970?file=65057016). Unfortunately, all it really says is that it's important for mental health professionals to support plural patients multiplicity if it helps them heal—but, that's their job already, and we aren't mental health professionals; we're **armchair** mental health professionals typing up essays on our phones. 
