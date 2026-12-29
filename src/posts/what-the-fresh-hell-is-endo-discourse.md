@@ -47,15 +47,15 @@ If you feel your blood boiling at some of these, I apologise. This is just a gra
 
 Since the system community sprouts from the DID community, it's most important to check the latest DSM when discussing medicalization. The DSM-V requires five key symptoms to be diagnosed: **A disruption in identity, gaps in memory that are inconsistent with ordinary forgetting, the symptoms cause significant distress or impairment, the symptoms are not part of a cultural or religious practice, and not due to substances or another medical condition.**  
  
-![DSM-5 article on the diagnosis of DID](did.png)
+![DSM-5 article on the diagnosis of DID](https://sidd.sproutling.site/bloglink/DID.png)
 
 Pretty simple, right? In theory, you don't need trauma to be diagnosed, you just need to have the symptoms! But not so fast—Now the DSM-V adds some information. DID may develop at any age, but is associated with childhood trauma and abuse. So no, you cannot be diagnosed without childhood trauma. However, in defense of self-diagnosing—which I will always allow for—**a part of DID is forgetting important parts of childhood trauma. It is entirely possible to have DID but not know what trauma caused it.**  
 
-![DSM-5 article on the development of DID](dev-did.png)
+![DSM-5 article on the development of DID](https://sidd.sproutling.site/bloglink/dev%20DID.png)
 
 But DID isn't the only dissociative disorder: OSDD-havers also make up a large part of the system community. This was much harder to research. I suppose OSDD research just isn't as thorough as DID research? Or isn't as commonly diagnosed? **Feel free to leave me an email or a guestbook message with more information on any of this.** What's relevant is that OSDD *requires trauma* for diagnosis, and primarily exists as a diagnosis when a patient does not fully meet the criteria for another dissociative disorder, but instead meets partial or mixed criteria. When presenting with alters, these alters may not be fully formed individuals.  
 
-![DSM-4 to DSM-5 DDNOS to OSDD comparison graphic](dsm-iv-to-dsm-v-ddnos-osdd.png)
+![DSM-4 to DSM-5 DDNOS to OSDD comparison graphic](https://sidd.sproutling.site/bloglink/DDNOS_to_OSDD.png)
 
 # Endogenic Systems: The Literature
 
