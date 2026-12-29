@@ -46,7 +46,7 @@ If you feel your blood boiling at some of these, I apologise. This is just a gra
 # What Does Medicine Say?
 
 Since the system community sprouts from the DID community, it's most important to check the latest DSM when discussing medicalization. The DSM-V requires five key symptoms to be diagnosed: **A disruption in identity, gaps in memory that are inconsistent with ordinary forgetting, the symptoms cause significant distress or impairment, the symptoms are not part of a cultural or religious practice, and not due to substances or another medical condition.**  
- 
+
 ![DSM-5 article on the diagnosis of DID](https://sidd.sproutling.site/bloglink/DID.png)
 
 Pretty simple, right? In theory, you don't need trauma to be diagnosed, you just need to have the symptoms! But not so fast—Now the DSM-V adds some information. DID may develop at any age, but is associated with childhood trauma and abuse. So no, you cannot be diagnosed without childhood trauma. However, in defense of self-diagnosing—which I will always allow for—**a part of DID is forgetting important parts of childhood trauma. It is entirely possible to have DID but not know what trauma caused it.**  
@@ -59,7 +59,7 @@ But DID isn't the only dissociative disorder: OSDD-havers also make up a large p
 
 # Endogenic Systems: The Literature
 
-*There is no literature.* I can't blame people for self-diagnosing off of Tiktok as kids instead of reading the literature. Hell, I was able to accurately self-diagnose my autism based [that episode of Girl Meets World](https://girlmeetsworld.fandom.com/wiki/Girl_Meets_Farkle). It's just what's **accessible**. I also can't blame people for defending their identities as endogenic systems. As a trans, gender nonconforming person, I truly see the parallels in having an unconventional identity that society says you must be sick for having, and science itself not having a good answer. *Truscum* will tell you transness should be medicalized to prevent people with no dysphoria from claiming transness, but *experience* will tell you this only leads to further stigma, targeting, and unhelpful exclusion of gender non-conforming trans people (because many, if not most, trans people are quite gender-conforming).   
+*There is no literature.* I can't blame people for self-diagnosing off of Tiktok as kids instead of reading the literature. Hell, I was able to accurately self-diagnose my autism based [that episode of Girl Meets World](https://girlmeetsworld.fandom.com/wiki/Girl_Meets_Farkle). It's just what's **accessible**. I also can't blame people for defending their identities as endogenic systems. As a trans, gender nonconforming person, I truly see the parallels in having an unconventional identity that society says you must be sick for having, and science itself not having a good answer. *Truscum* will tell you transness should be medicalized to prevent people with no dysphoria from claiming transness, but *experience* will tell you this only leads to further stigma, targeting, and unhelpful exclusion of gender non-conforming trans people (because many, if not most, trans people are quite gender-conforming).  
 That said, I don't want to ignore key differences: Trans identity is related to a pure social construct, and plurality is not. Transgender identification is based on external factors (you don't have to be trans to want top surgery), while plural identification is based on internal ones. **There is no social construct that assigns you your unique interests, preferences, and personalities.** And because of those differences, it's much easier to say "gender is made up anyway, change society to fit trans people" than it is to say "having internality is made up anyway (it's not), change this small, internality-based community to include people with a different internality". Does that make sense? What I mean is that the pro-endo stance is traveling a bit of a logical uphill battle. It is not insurmountable, but it is steep. Let's see what we can find pushing that great boulder!
 
 ## Wikipedia: Plural Identity
@@ -67,9 +67,10 @@ That said, I don't want to ignore key differences: Trans identity is related to 
 We love Wikipedia here. It's not the best, but it's more than nothing. 
 
 > Plural identity or plurality is a self-reported identity used by those who believe they experience multiple distinct consciousnesses, identities, or self-states. Various communities dedicated to plurality exist online, including sites for blogging or instant messaging. The plural subculture also includes some who practice tulpamancy as part of the identity.  
-> I'm not gonna hold you bro this sounds ASS. I does *not* seem like it went through the typical Wikipedia edits at all. But that's just my spider senses tingling, let's read on. Despite my concerns, this article *still* contains a valuable opinion within it.   
-> The identity and its related vocabulary was first present in mailing lists of the 1980s.\[1\] In the 1990s, online plural communities and their associated organizations emerged in greater abundance,\[2\] and by 2001, online communities dedicated to plurality started to appear... n 2019, the terms endogenic and traumagenic were discussed during a presentation at the Plural Positivity World Conference.  
-> Now that's pretty rad. A World Conference too!? And I was able to find **one** study including endogenic systems [here](https://repository.mmu.ac.uk/articles/thesis/Exploring_emerging_multiplicity_and_psychosocial_functioning_a_constructivist_grounded_theory_study/32483970?file=65057016). Unfortunately, all it really says is that it's important for mental health professionals to support plural patients multiplicity if it helps them heal—but, that's their job already, and we aren't mental health professionals; we're **armchair** mental health professionals typing up essays on our phones. 
+I'm not gonna hold you bro this sounds ASS. I does *not* seem like it went through the typical Wikipedia edits at all. But that's just my spider senses tingling, let's read on. Despite my concerns, this article *still* contains a valuable opinion within it.  
+> The identity and its related vocabulary was first present in mailing lists of the 1980s.\[1\] In the 1990s, online plural communities and their associated organizations emerged in greater abundance,\[2\] and by 2001, online communities dedicated to plurality started to appear... n 2019, the terms endogenic and traumagenic were discussed during a presentation at the Plural Positivity World Conference.
+
+Now that's pretty rad. A World Conference too!? And I was able to find **one** study including endogenic systems [here](https://repository.mmu.ac.uk/articles/thesis/Exploring_emerging_multiplicity_and_psychosocial_functioning_a_constructivist_grounded_theory_study/32483970?file=65057016). Unfortunately, all it really says is that it's important for mental health professionals to support plural patients multiplicity if it helps them heal—but, that's their job already, and we aren't mental health professionals; we're **armchair** mental health professionals typing up essays on our phones. 
 
 ## Wait, Now What?
 
@@ -82,7 +83,8 @@ Ok here's what I found:
 > "We're pretty sure we're traumagenic but its nobody's business"  
 > "You don't need DID to be a system"  
 > "We were told we were endogenic by our gatekeeper \[of trauma\] and it likely saved our life"  
-> Someone also mentioned that the meaning of *endogenic* has changed over time, with some people believing you could have DID/OSDD without trauma. We've already discussed why this isn't true, definitionally, so I'm not using that definition. 
+
+Someone also mentioned that the meaning of *endogenic* has changed over time, with some people believing you could have DID/OSDD without trauma. We've already discussed why this isn't true, definitionally, so I'm not using that definition. 
 
 ## The Loudest Voices
 
