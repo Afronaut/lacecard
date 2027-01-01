@@ -11,13 +11,7 @@
   margin: 0 auto;
 }
 
-@media (min-width: 768px) {
-  .site-layout {
-    /* A wider fixed column for the sidebar. 16rem (256px) read as
-       cramped once font-size math was fixed elsewhere in this file. */
-    grid-template-columns: minmax(0, 1fr) 20rem;
-  }
-}
+
 
 /* Ensure content doesn't overflow viewport on mobile */
 main {
@@ -75,10 +69,9 @@ article {
   padding: 0 1.5rem;
   margin: 0 auto;
 }
-
-@media (min-width: 768px) {
-  .container {
-    max-width: 120rem;
-    padding: 0 2rem;
-  }
+.centered-image {
+  margin-left: auto;
+  margin-right: auto;
+  min-height: 10vh;
+  max-height: 60vh;
 }

@@ -68,6 +68,16 @@ eleventyConfig.addFilter("readableDate", (dateObj) => {
 
 Bold: **bold text**. Italic: *italic text*. Strikethrough: ~~struck out~~.
 
+## Buttons
+
+<button>hey</button>
+
+<button
+  class="iine-button"
+  data-icon="heart"
+  aria-hidden="true">
+</button>
+
 ## Footnotes
 
 Here's a sentence with a footnote.[^1]

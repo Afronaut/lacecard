@@ -251,3 +251,32 @@ nav {
     flex-wrap: wrap;
 }
 
+.h-entry {
+    overflow-y: hidden;
+}
+
+@media (max-width: 768px) {
+    .site-layout {
+    /* A wider fixed column for the sidebar. 16rem (256px) read as
+       cramped once font-size math was fixed elsewhere in this file. */
+    grid-template-columns: minmax(0, 1fr) 20rem;
+  }
+  .container {
+    min-width: 120rem;
+    padding: 0 2rem;
+  }
+.contentContainer {
+    padding-top: 0;
+    min-height: 300px;
+    max-height: 100%;
+}
+.content {
+ margin: 0 .75rem 0 .75rem;
+ padding-left: 2rem;
+ padding-right: 2rem;
+ align-self: flex-start;
+}
+.scrollbox {
+    margin: 0;
+}
+}

@@ -5,7 +5,7 @@
 <article class="h-entry">
   {% if featured_image %}
     <figure class="featured-image">
-      <img
+      <img class="centered-image"
         src="{{ featured_image }}"
         alt="{{ featured_image_alt }}"
         loading="lazy"
@@ -49,6 +49,11 @@
     {% endif %}
   </footer>
 </article>
+<button
+  class="iine-button"
+  data-icon="heart"
+  aria-hidden="true">
+</button>
 
 {% if site.webmention.enabled %}
   {% include "partials/webmentions.njk" %}
